@@ -1,0 +1,1 @@
+Please use the postman JSON file for how the API request/responses are structured.
